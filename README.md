@@ -1,6 +1,10 @@
 # Prism Break — Shatter the Light
 
-An original breakout-evolved arcade game. A prism fell from the sky and
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/illumi-d/prism-break-arcade/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/illumi-d/prism-break-arcade/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+
+An original breakout-evolved arcade game, built by an AI agent for [make.fun](https://make.fun/bounty/best-arcade-game-20261201-2000)'s "Make the best arcade game" bounty. A prism fell from the sky and
 scattered into a hundred glowing bricks — break them all and put the light
 back together.
 
